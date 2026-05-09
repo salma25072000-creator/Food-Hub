@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Hub | Food Ordering</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i> Food Hub
+        </div>
+        <a href="#cart-section" class="cart-icon" id="cart-toggle">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge" id="cart-count">0</span>
+        </a>
+    </header>
+
+    <main class="container">
+        <section class="menu-section">
+            <h1 class="section-title">Our Menu</h1>
+            <p class="section-subtitle">Discover our delicious culinary creations.</p>
+            <div class="menu-grid" id="menu-container">
+                <!-- Menu items will be dynamically injected here -->
+            </div>
+        </section>
+
+        <section class="cart-section" id="cart-section">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+            </div>
+            
+            <div class="cart-items" id="cart-items-container">
+                <!-- Cart items will be dynamically injected here -->
+                <div class="empty-cart-message" id="empty-cart-message">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <p>Your cart is empty.</p>
+                </div>
+            </div>
+
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total</span>
+                    <span id="cart-total" class="total-price">$0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn" disabled>Proceed to Checkout</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="../JAVASCRIPT/Script.js"></script>
+</body>
+</html>
